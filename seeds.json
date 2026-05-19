@@ -1,0 +1,26 @@
+[
+  {
+    "id": "github:stripe/openapi/spec3.yaml",
+    "source_url": "https://raw.githubusercontent.com/stripe/openapi/master/openapi/spec3.yaml"
+  },
+  {
+    "id": "github:twilio/twilio-oai/api.yaml",
+    "source_url": "https://raw.githubusercontent.com/twilio/twilio-oai/main/spec/yaml/twilio_api_v2010.yaml"
+  },
+  {
+    "id": "github:APIs-guru/openapi-directory/github.yaml",
+    "source_url": "https://raw.githubusercontent.com/APIs-guru/openapi-directory/main/APIs/github.com/api.github.com/1.1.4/openapi.yaml"
+  },
+  {
+    "id": "github:hashicorp/vault/openapi.json",
+    "source_url": "https://raw.githubusercontent.com/hashicorp/vault/main/website/public/api-docs/openapi.json"
+  },
+  {
+    "id": "github:OAI/OpenAPI-Specification/petstore.yaml",
+    "source_url": "https://raw.githubusercontent.com/OAI/OpenAPI-Specification/main/examples/v3.0/petstore.yaml"
+  },
+  {
+    "id": "github:github/rest-api-description/api.github.com.yaml",
+    "source_url": "https://raw.githubusercontent.com/github/rest-api-description/main/descriptions/api.github.com/api.github.com.yaml"
+  }
+]

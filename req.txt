@@ -1,0 +1,51 @@
+OpenAPI Crawler - Runtime Requirements
+=====================================
+
+1) Required software
+- Node.js >= 18.x
+- npm >= 9.x (comes with Node.js)
+- Git (for cloning the repository)
+- Internet access (GitHub API + raw GitHub files)
+
+2) Optional but recommended
+- GitHub Personal Access Token (PAT) for higher API rate limit
+  - Without token: ~10 requests/min for GitHub search API
+  - With token: ~30 requests/min
+
+3) Setup commands
+- Clone:
+  git clone <your-repo-url>
+  cd openapi-crawler
+
+- Install dependencies:
+  npm install
+
+- Create environment file:
+  copy .env.example .env
+  (or: cp .env.example .env)
+
+- Set token in .env (optional):
+  GITHUB_TOKEN=your_token_here
+
+4) Run commands
+- One crawl cycle:
+  npm start
+
+- Continuous polling mode:
+  npm run watch
+
+- Print latest summary:
+  npm run report
+
+- Run tests:
+  npm test
+
+5) Output locations
+- Main catalog: data/catalog.json
+- ETag cache: data/etags.json
+- History snapshots: data/history/
+- Last summary: data/last_summary.json
+
+6) Common issue
+- If npm says package.json not found, run commands from the project root:
+  d:\SUM\Apimatic\openapi-crawler

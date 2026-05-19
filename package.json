@@ -1,0 +1,27 @@
+{
+  "name": "openapi-crawler",
+  "version": "1.0.0",
+  "description": "Production-quality OpenAPI/Swagger spec crawler with versioned catalog, content-hash change detection, and scheduled re-crawls.",
+  "type": "module",
+  "main": "index.mjs",
+  "scripts": {
+    "start": "node index.mjs --run",
+    "watch": "node index.mjs --watch",
+    "report": "node index.mjs --report",
+    "test": "vitest run",
+    "test:watch": "vitest"
+  },
+  "dependencies": {
+    "@apidevtools/swagger-parser": "^10.1.0",
+    "dotenv": "^16.4.5",
+    "js-yaml": "^4.1.0",
+    "node-cron": "^3.0.3",
+    "pino": "^9.4.0"
+  },
+  "devDependencies": {
+    "vitest": "^2.1.1"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

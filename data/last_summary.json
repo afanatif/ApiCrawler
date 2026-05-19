@@ -1,0 +1,12 @@
+{
+  "event": "summary_report",
+  "run_id": "6493d6f8-6a8d-4fe8-a14d-eaf0f547a6f1",
+  "duration_ms": 24586,
+  "total": 50,
+  "new": 0,
+  "updated": 3,
+  "unchanged": 45,
+  "failed": 2,
+  "stale": 0,
+  "invalid": 0
+}

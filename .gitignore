@@ -1,0 +1,7 @@
+node_modules/
+.env
+data/catalog.json
+data/etags.json
+data/history/
+*.log
+.DS_Store
